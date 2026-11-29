@@ -426,5 +426,29 @@
     "sourceName": "BSD",
     "status": "promoted",
     "notes": "Automatically detected from a finished BSD match using Erling Haaland player ID 852. Processed by the automatic publication pipeline."
+  },
+  {
+    "provider": "BSD",
+    "providerFixtureId": 209645,
+    "providerEventId": "209645-852-34-0-20",
+    "providerDetail": "regular",
+    "discoveredAt": "2026-11-29T19:18:12.273Z",
+    "date": "2026-11-29",
+    "club": "Manchester City",
+    "opponent": "Arsenal",
+    "competition": "Premier League",
+    "competitionType": "League",
+    "venue": "Away",
+    "minute": 34,
+    "addedTimeMinute": null,
+    "penalty": false,
+    "bodyPart": "Right Foot",
+    "assist": "J. Gvardiol",
+    "scoreAfterGoal": "0-1",
+    "teamResult": "D",
+    "sourceUrl": "https://sports.bzzoiro.com/api/v2/events/209645/incidents/",
+    "sourceName": "BSD",
+    "status": "promoted",
+    "notes": "Automatically detected from a finished BSD match using Erling Haaland player ID 852. Processed by the automatic publication pipeline."
   }
 ]
