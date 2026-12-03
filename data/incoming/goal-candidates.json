@@ -450,5 +450,29 @@
     "sourceName": "BSD",
     "status": "promoted",
     "notes": "Automatically detected from a finished BSD match using Erling Haaland player ID 852. Processed by the automatic publication pipeline."
+  },
+  {
+    "provider": "BSD",
+    "providerFixtureId": 209662,
+    "providerEventId": "209662-852-40-0-13",
+    "providerDetail": "regular",
+    "discoveredAt": "2026-12-03T18:15:20.792Z",
+    "date": "2026-12-02",
+    "club": "Manchester City",
+    "opponent": "Leeds United",
+    "competition": "Premier League",
+    "competitionType": "League",
+    "venue": "Home",
+    "minute": 40,
+    "addedTimeMinute": null,
+    "penalty": false,
+    "bodyPart": "Left Foot",
+    "assist": "I. Ndiaye",
+    "scoreAfterGoal": "2-0",
+    "teamResult": "W",
+    "sourceUrl": "https://sports.bzzoiro.com/api/v2/events/209662/incidents/",
+    "sourceName": "BSD",
+    "status": "promoted",
+    "notes": "Automatically detected from a finished BSD match using Erling Haaland player ID 852. Processed by the automatic publication pipeline."
   }
 ]
