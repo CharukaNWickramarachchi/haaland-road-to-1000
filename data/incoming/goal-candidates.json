@@ -474,5 +474,29 @@
     "sourceName": "BSD",
     "status": "promoted",
     "notes": "Automatically detected from a finished BSD match using Erling Haaland player ID 852. Processed by the automatic publication pipeline."
+  },
+  {
+    "provider": "BSD",
+    "providerFixtureId": 209667,
+    "providerEventId": "209667-852-45-0-16",
+    "providerDetail": "penalty",
+    "discoveredAt": "2026-12-06T01:43:45.736Z",
+    "date": "2026-12-05",
+    "club": "Manchester City",
+    "opponent": "Brentford",
+    "competition": "Premier League",
+    "competitionType": "League",
+    "venue": "Away",
+    "minute": 45,
+    "addedTimeMinute": null,
+    "penalty": true,
+    "bodyPart": "Left Foot",
+    "assist": null,
+    "scoreAfterGoal": "0-1",
+    "teamResult": "D",
+    "sourceUrl": "https://sports.bzzoiro.com/api/v2/events/209667/incidents/",
+    "sourceName": "BSD",
+    "status": "promoted",
+    "notes": "Automatically detected from a finished BSD match using Erling Haaland player ID 852. Processed by the automatic publication pipeline."
   }
 ]
