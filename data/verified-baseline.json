@@ -1,7 +1,7 @@
 {
-  "verifiedThrough": "2026-12-05",
+  "verifiedThrough": "2026-12-08",
   "methodologyVersion": "1.0",
-  "careerTotal": 382,
+  "careerTotal": 383,
   "teams": [
     {
       "team": "Bryne FK",
@@ -25,7 +25,7 @@
     },
     {
       "team": "Manchester City",
-      "expectedGoals": 179,
+      "expectedGoals": 180,
       "sourceId": "bsd-live-events"
     },
     {

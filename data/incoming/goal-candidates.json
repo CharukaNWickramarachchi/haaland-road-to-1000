@@ -498,5 +498,29 @@
     "sourceName": "BSD",
     "status": "promoted",
     "notes": "Automatically detected from a finished BSD match using Erling Haaland player ID 852. Processed by the automatic publication pipeline."
+  },
+  {
+    "provider": "BSD",
+    "providerFixtureId": 601023,
+    "providerEventId": "601023-852-73-0-6",
+    "providerDetail": "regular",
+    "discoveredAt": "2026-12-09T00:46:06.410Z",
+    "date": "2026-12-08",
+    "club": "Manchester City",
+    "opponent": "FC Barcelona",
+    "competition": "UEFA Champions League",
+    "competitionType": "Continental",
+    "venue": "Away",
+    "minute": 73,
+    "addedTimeMinute": null,
+    "penalty": false,
+    "bodyPart": "Head",
+    "assist": null,
+    "scoreAfterGoal": "1-1",
+    "teamResult": "L",
+    "sourceUrl": "https://sports.bzzoiro.com/api/v2/events/601023/incidents/",
+    "sourceName": "BSD",
+    "status": "promoted",
+    "notes": "Automatically detected from a finished BSD match using Erling Haaland player ID 852. Processed by the automatic publication pipeline."
   }
 ]
