@@ -522,5 +522,29 @@
     "sourceName": "BSD",
     "status": "promoted",
     "notes": "Automatically detected from a finished BSD match using Erling Haaland player ID 852. Processed by the automatic publication pipeline."
+  },
+  {
+    "provider": "BSD",
+    "providerFixtureId": 209683,
+    "providerEventId": "209683-852-52-0-15",
+    "providerDetail": "regular",
+    "discoveredAt": "2026-12-12T19:48:44.511Z",
+    "date": "2026-12-12",
+    "club": "Manchester City",
+    "opponent": "Chelsea",
+    "competition": "Premier League",
+    "competitionType": "League",
+    "venue": "Home",
+    "minute": 52,
+    "addedTimeMinute": null,
+    "penalty": false,
+    "bodyPart": "Left Foot",
+    "assist": "J. Doku",
+    "scoreAfterGoal": "1-1",
+    "teamResult": "D",
+    "sourceUrl": "https://sports.bzzoiro.com/api/v2/events/209683/incidents/",
+    "sourceName": "BSD",
+    "status": "promoted",
+    "notes": "Automatically detected from a finished BSD match using Erling Haaland player ID 852. Processed by the automatic publication pipeline."
   }
 ]
